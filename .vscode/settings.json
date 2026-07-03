@@ -1,0 +1,8 @@
+{
+  "python.testing.pytestEnabled": true,
+  "python.testing.cwd": "${workspaceFolder}/backend",
+  "python.testing.pytestArgs": ["tests", "-q"],
+  "python.analysis.extraPaths": ["${workspaceFolder}/backend"],
+  "files.exclude": { "**/__pycache__": true, "frontend/node_modules": true },
+  "search.exclude": { "backend/data/**": true, "frontend/dist/**": true }
+}

@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Setup + run app", "type": "shell", "command": "bash ${workspaceFolder}/run_mac.sh", "problemMatcher": [] },
+    { "label": "Frontend dev (hot reload)", "type": "shell", "command": "npm run dev", "options": { "cwd": "${workspaceFolder}/frontend" }, "isBackground": true, "problemMatcher": [] },
+    { "label": "Benchmark vs Google", "type": "shell", "command": "python3 scripts/benchmark.py --profile comfortable --out reports", "options": { "cwd": "${workspaceFolder}/backend" }, "problemMatcher": [] }
+  ]
+}
