@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="ride-calgary synthetic fixture">
+  <node id="1000" lat="51.0400000" lon="-114.0900000"/>
+  <node id="1001" lat="51.0400000" lon="-114.0875000"/>
+  <node id="1002" lat="51.0400000" lon="-114.0850000"/>
+  <node id="1003" lat="51.0400000" lon="-114.0825000"/>
+  <node id="1004" lat="51.0400000" lon="-114.0800000"/>
+  <node id="1005" lat="51.0400000" lon="-114.0775000"/>
+  <node id="1006" lat="51.0400000" lon="-114.0750000"/>
+  <node id="1012" lat="51.0400000" lon="-114.0600000"/>
+  <node id="1100" lat="51.0415000" lon="-114.0900000"/>
+  <node id="1101" lat="51.0415000" lon="-114.0875000"/>
+  <node id="1102" lat="51.0415000" lon="-114.0850000"/>
+  <node id="1106" lat="51.0415000" lon="-114.0750000"/>
+  <node id="1112" lat="51.0415000" lon="-114.0600000"/>
+  <node id="1200" lat="51.0430000" lon="-114.0900000"/>
+  <node id="1201" lat="51.0430000" lon="-114.0875000"/>
+  <node id="1202" lat="51.0430000" lon="-114.0850000"/>
+  <node id="1203" lat="51.0430000" lon="-114.0825000"/>
+  <node id="1204" lat="51.0430000" lon="-114.0800000"/>
+  <node id="1205" lat="51.0430000" lon="-114.0775000"/>
+  <node id="1206" lat="51.0430000" lon="-114.0750000"/>
+  <node id="1212" lat="51.0430000" lon="-114.0600000"/>
+  <node id="1300" lat="51.0445000" lon="-114.0900000"/>
+  <node id="1301" lat="51.0445000" lon="-114.0875000"/>
+  <node id="1302" lat="51.0445000" lon="-114.0850000"/>
+  <node id="1306" lat="51.0445000" lon="-114.0750000"/>
+  <node id="1312" lat="51.0445000" lon="-114.0600000"/>
+  <node id="1400" lat="51.0460000" lon="-114.0900000"/>
+  <node id="1401" lat="51.0460000" lon="-114.0875000"/>
+  <node id="1402" lat="51.0460000" lon="-114.0850000"/>
+  <node id="1403" lat="51.0460000" lon="-114.0825000"/>
+  <node id="1404" lat="51.0460000" lon="-114.0800000"/>
+  <node id="1405" lat="51.0460000" lon="-114.0775000"/>
+  <node id="1406" lat="51.0460000" lon="-114.0750000"/>
+  <node id="1407" lat="51.0460000" lon="-114.0725000"/>
+  <node id="1408" lat="51.0460000" lon="-114.0700000"/>
+  <node id="1409" lat="51.0460000" lon="-114.0675000"/>
+  <node id="1410" lat="51.0460000" lon="-114.0650000"/>
+  <node id="1411" lat="51.0460000" lon="-114.0625000"/>
+  <node id="1412" lat="51.0460000" lon="-114.0600000"/>
+  <node id="1500" lat="51.0475000" lon="-114.0900000"/>
+  <node id="1501" lat="51.0475000" lon="-114.0875000"/>
+  <node id="1502" lat="51.0475000" lon="-114.0850000"/>
+  <node id="1506" lat="51.0475000" lon="-114.0750000"/>
+  <node id="1507" lat="51.0475000" lon="-114.0725000"/>
+  <node id="1508" lat="51.0475000" lon="-114.0700000"/>
+  <node id="1509" lat="51.0475000" lon="-114.0675000"/>
+  <node id="1510" lat="51.0475000" lon="-114.0650000"/>
+  <node id="1511" lat="51.0475000" lon="-114.0625000"/>
+  <node id="1512" lat="51.0475000" lon="-114.0600000"/>
+  <node id="1600" lat="51.0490000" lon="-114.0900000"/>
+  <node id="1601" lat="51.0490000" lon="-114.0875000"/>
+  <node id="1602" lat="51.0490000" lon="-114.0850000"/>
+  <node id="1606" lat="51.0490000" lon="-114.0750000"/>
+  <node id="1607" lat="51.0490000" lon="-114.0725000"/>
+  <node id="1608" lat="51.0490000" lon="-114.0700000"/>
+  <node id="1609" lat="51.0490000" lon="-114.0675000"/>
+  <node id="1610" lat="51.0490000" lon="-114.0650000"/>
+  <node id="1611" lat="51.0490000" lon="-114.0625000"/>
+  <node id="1612" lat="51.0490000" lon="-114.0600000"/>
+  <node id="1700" lat="51.0505000" lon="-114.0900000"/>
+  <node id="1701" lat="51.0505000" lon="-114.0875000"/>
+  <node id="1702" lat="51.0505000" lon="-114.0850000"/>
+  <node id="1706" lat="51.0505000" lon="-114.0750000"/>
+  <node id="1707" lat="51.0505000" lon="-114.0725000"/>
+  <node id="1708" lat="51.0505000" lon="-114.0700000"/>
+  <node id="1709" lat="51.0505000" lon="-114.0675000"/>
+  <node id="1710" lat="51.0505000" lon="-114.0650000"/>
+  <node id="1711" lat="51.0505000" lon="-114.0625000"/>
+  <node id="1712" lat="51.0505000" lon="-114.0600000"/>
+  <node id="1800" lat="51.0520000" lon="-114.0900000"/>
+  <node id="1801" lat="51.0520000" lon="-114.0875000"/>
+  <node id="1802" lat="51.0520000" lon="-114.0850000"/>
+  <node id="1803" lat="51.0520000" lon="-114.0825000"/>
+  <node id="1804" lat="51.0520000" lon="-114.0800000"/>
+  <node id="1805" lat="51.0520000" lon="-114.0775000"/>
+  <node id="1806" lat="51.0520000" lon="-114.0750000"/>
+  <node id="1807" lat="51.0520000" lon="-114.0725000"/>
+  <node id="1808" lat="51.0520000" lon="-114.0700000"/>
+  <node id="1809" lat="51.0520000" lon="-114.0675000"/>
+  <node id="1810" lat="51.0520000" lon="-114.0650000"/>
+  <node id="1811" lat="51.0520000" lon="-114.0625000"/>
+  <node id="1812" lat="51.0520000" lon="-114.0600000"/>
+  <node id="5000" lat="51.0458800" lon="-114.0900000"/>
+  <node id="5001" lat="51.0458800" lon="-114.0875000"/>
+  <node id="5002" lat="51.0458800" lon="-114.0850000"/>
+  <node id="5003" lat="51.0458800" lon="-114.0825000"/>
+  <node id="5004" lat="51.0458800" lon="-114.0800000"/>
+  <node id="5005" lat="51.0458800" lon="-114.0775000"/>
+  <node id="5006" lat="51.0458800" lon="-114.0750000"/>
+  <node id="5007" lat="51.0458800" lon="-114.0725000"/>
+  <node id="5008" lat="51.0458800" lon="-114.0700000"/>
+  <node id="5009" lat="51.0458800" lon="-114.0675000"/>
+  <node id="5010" lat="51.0458800" lon="-114.0650000"/>
+  <node id="5011" lat="51.0458800" lon="-114.0625000"/>
+  <way id="1">
+    <nd ref="1800"/>
+    <nd ref="1801"/>
+    <nd ref="1802"/>
+    <nd ref="1803"/>
+    <nd ref="1804"/>
+    <nd ref="1805"/>
+    <nd ref="1806"/>
+    <nd ref="1807"/>
+    <nd ref="1808"/>
+    <nd ref="1809"/>
+    <nd ref="1810"/>
+    <nd ref="1811"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="name" v="Riverside Pathway (synthetic)"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="2">
+    <nd ref="1400"/>
+    <nd ref="1401"/>
+    <nd ref="1402"/>
+    <nd ref="1403"/>
+    <nd ref="1404"/>
+    <nd ref="1405"/>
+    <nd ref="1406"/>
+    <nd ref="1407"/>
+    <nd ref="1408"/>
+    <nd ref="1409"/>
+    <nd ref="1410"/>
+    <nd ref="1411"/>
+    <nd ref="1412"/>
+    <tag k="highway" v="primary"/>
+    <tag k="name" v="Centre Ave (synthetic)"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="lanes" v="4"/>
+  </way>
+  <way id="3">
+    <nd ref="1200"/>
+    <nd ref="1201"/>
+    <nd ref="1202"/>
+    <nd ref="1203"/>
+    <nd ref="1204"/>
+    <nd ref="1205"/>
+    <nd ref="1206"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="name" v="Painted Lane Rd (synthetic)"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="lanes" v="2"/>
+    <tag k="cycleway" v="lane"/>
+  </way>
+  <way id="4">
+    <nd ref="1002"/>
+    <nd ref="1102"/>
+    <nd ref="1202"/>
+    <nd ref="1302"/>
+    <nd ref="1402"/>
+    <nd ref="1502"/>
+    <nd ref="1602"/>
+    <nd ref="1702"/>
+    <nd ref="1802"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="name" v="Cycle Track St (synthetic)"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="lanes" v="2"/>
+    <tag k="cycleway" v="track"/>
+  </way>
+  <way id="5">
+    <nd ref="1006"/>
+    <nd ref="1106"/>
+    <nd ref="1206"/>
+    <nd ref="1306"/>
+    <nd ref="1406"/>
+    <nd ref="1506"/>
+    <nd ref="1606"/>
+    <nd ref="1706"/>
+    <nd ref="1806"/>
+    <tag k="highway" v="primary"/>
+    <tag k="name" v="Arterial Trail (synthetic)"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="lanes" v="6"/>
+  </way>
+  <way id="6">
+    <nd ref="1410"/>
+    <nd ref="1510"/>
+    <nd ref="1610"/>
+    <nd ref="1710"/>
+    <nd ref="1810"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Oneway St (synthetic)"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="7">
+    <nd ref="1012"/>
+    <nd ref="1112"/>
+    <nd ref="1212"/>
+    <nd ref="1312"/>
+    <nd ref="1412"/>
+    <nd ref="1512"/>
+    <nd ref="1612"/>
+    <nd ref="1712"/>
+    <nd ref="1812"/>
+    <tag k="highway" v="motorway"/>
+    <tag k="name" v="Freeway (synthetic)"/>
+    <tag k="maxspeed" v="100"/>
+    <tag k="lanes" v="6"/>
+  </way>
+  <way id="8">
+    <nd ref="1000"/>
+    <nd ref="1001"/>
+    <nd ref="1002"/>
+    <nd ref="1003"/>
+    <nd ref="1004"/>
+    <nd ref="1005"/>
+    <nd ref="1006"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="1 St S (synthetic)"/>
+  </way>
+  <way id="9">
+    <nd ref="1000"/>
+    <nd ref="1100"/>
+    <nd ref="1200"/>
+    <nd ref="1300"/>
+    <nd ref="1400"/>
+    <nd ref="1500"/>
+    <nd ref="1600"/>
+    <nd ref="1700"/>
+    <nd ref="1800"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="West Rd (synthetic)"/>
+  </way>
+  <way id="10">
+    <nd ref="1100"/>
+    <nd ref="1101"/>
+    <nd ref="1102"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="W1 Lane (synthetic)"/>
+  </way>
+  <way id="11">
+    <nd ref="1300"/>
+    <nd ref="1301"/>
+    <nd ref="1302"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="W3 Lane (synthetic)"/>
+  </way>
+  <way id="12">
+    <nd ref="1500"/>
+    <nd ref="1501"/>
+    <nd ref="1502"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="W5 Lane (synthetic)"/>
+  </way>
+  <way id="13">
+    <nd ref="1600"/>
+    <nd ref="1601"/>
+    <nd ref="1602"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="W6 Lane (synthetic)"/>
+  </way>
+  <way id="14">
+    <nd ref="1700"/>
+    <nd ref="1701"/>
+    <nd ref="1702"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="W7 Lane (synthetic)"/>
+  </way>
+  <way id="15">
+    <nd ref="1506"/>
+    <nd ref="1507"/>
+    <nd ref="1508"/>
+    <nd ref="1509"/>
+    <nd ref="1510"/>
+    <nd ref="1511"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="E5 Cres (synthetic)"/>
+  </way>
+  <way id="16">
+    <nd ref="1606"/>
+    <nd ref="1607"/>
+    <nd ref="1608"/>
+    <nd ref="1609"/>
+    <nd ref="1610"/>
+    <nd ref="1611"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="E6 Cres (synthetic)"/>
+  </way>
+  <way id="17">
+    <nd ref="1706"/>
+    <nd ref="1707"/>
+    <nd ref="1708"/>
+    <nd ref="1709"/>
+    <nd ref="1710"/>
+    <nd ref="1711"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="E7 Cres (synthetic)"/>
+  </way>
+  <way id="18">
+    <nd ref="1411"/>
+    <nd ref="1511"/>
+    <nd ref="1611"/>
+    <nd ref="1711"/>
+    <nd ref="1811"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="East Rd (synthetic)"/>
+  </way>
+  <way id="19">
+    <nd ref="5000"/>
+    <nd ref="5001"/>
+    <nd ref="5002"/>
+    <nd ref="5003"/>
+    <nd ref="5004"/>
+    <nd ref="5005"/>
+    <nd ref="5006"/>
+    <nd ref="5007"/>
+    <nd ref="5008"/>
+    <nd ref="5009"/>
+    <nd ref="5010"/>
+    <nd ref="5011"/>
+    <tag k="highway" v="footway"/>
+    <tag k="footway" v="sidewalk"/>
+  </way>
+  <way id="20">
+    <nd ref="1400"/>
+    <nd ref="5000"/>
+    <tag k="highway" v="footway"/>
+    <tag k="footway" v="crossing"/>
+  </way>
+  <way id="21">
+    <nd ref="1411"/>
+    <nd ref="5011"/>
+    <tag k="highway" v="footway"/>
+    <tag k="footway" v="crossing"/>
+  </way>
+</osm>
